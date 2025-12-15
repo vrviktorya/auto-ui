@@ -35,20 +35,7 @@ app.post('/api/analyze', async (req, res) => {
 
         console.log(`🔄 Starting analysis of: ${url}`);
         
-        const result = await analyzeDesignSystem(url);
-        
-        // Отладочная информация
-        console.log('✅ Analysis completed successfully');
-        console.log('📊 Colors extracted:', result.colors?.palette?.length || 0);
-        console.log('📊 Layout data:', {
-            spacing: result.layout?.spacing?.values?.length || 0,
-            containers: result.layout?.containers?.widths?.length || 0,
-            patterns: result.layout?.patterns || {}
-        });
-        console.log('📊 Composition data:', {
-            summary: result.composition?.summary || {},
-            sections: result.composition?.sections?.length || 0
-        });
+        const result = await analyzeDesignSystem(url, 'full');
         
         // Добавляем в историю
         const historyItem = {
@@ -73,8 +60,7 @@ app.post('/api/analyze', async (req, res) => {
         });
 
     } catch (error) {
-        console.error('❌ Analysis error details:', error);
-        console.error('❌ Stack trace:', error.stack);
+        console.error('❌ Analysis error:', error);
         res.status(500).json({
             success: false,
             error: error.message,
@@ -189,7 +175,6 @@ app.get('/api/export/formats', (req, res) => {
 // Эндпоинт для синтеза сайта
 app.post('/api/synthesize', async (req, res) => {
     try {
-        console.log('📦 Design system data:', JSON.stringify(req.body.designSystem, null, 2));
         const { designSystem, templateType = 'corporate' } = req.body;
         
         if (!designSystem) {
