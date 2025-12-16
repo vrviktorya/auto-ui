@@ -123,6 +123,21 @@
                             </div>
                         </div>
 
+                        <!-- Композиция -->
+                        <div class="result-section">
+                            <h3><span class="section-icon material-symbols-outlined">dashboard</span>Композиция</h3>
+                            
+                            <!-- Сводка layout -->
+                            <div class="layout-summary-section" id="layoutSummary">
+                                <!-- Summary will be injected here -->
+                            </div>
+                            
+                            <!-- Структурные паттерны -->
+                            <div class="structural-patterns-section" id="structuralPatterns">
+                                <!-- Patterns will be injected here -->
+                            </div>
+                        </div>
+
                         <!-- Design Tokens -->
                         <div class="result-section">
                             <h3><span class="section-icon material-symbols-outlined">token</span>Дизайн-токены</h3>
@@ -135,6 +150,10 @@
                                     <div class="token-category">
                                         <h4>Типографика</h4>
                                         <pre id="typographyTokens" class="code-block"></pre>
+                                    </div>
+                                    <div class="token-category">
+                                        <h4>Композиция</h4>
+                                        <pre id="compositionTokens" class="code-block"></pre>
                                     </div>
                                 </div>
                             </div>
@@ -171,6 +190,7 @@
                                 <option value="startup">Стартап</option>
                                 <option value="portfolio">Портфолио</option>
                                 <option value="minimal">Минималистичный</option>
+                                <option value="structured" selected>Структурный (по анализу)</option>
                             </select>
                             <button class="btn-secondary" id="generateSiteBtn"><span class="material-symbols-outlined">refresh</span>Обновить</button>
                             <button class="btn-secondary" id="downloadSiteBtn"><span class="material-symbols-outlined">download</span>Скачать HTML</button>

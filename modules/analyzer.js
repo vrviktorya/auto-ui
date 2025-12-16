@@ -1,6 +1,7 @@
 const puppeteer = require('puppeteer');
 const BasicColorExtractor = require('./basicColorExtractor');
 const UltraSimpleColorAnalyzer = require('./ultrasimpleColorAnalyzer');
+const LayoutAnalyzer = require('./layoutAnalyzer');
 //const HybridColorAnalyzer = require('./hybridColorAnalyzer'); // ЗАМЕНЯЕМ
 //const EnhancedColorExtractor = require('./enhancedColorExtractor'); // Новый извлекатель
 
