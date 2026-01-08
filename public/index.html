@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
 </head>
+
 <body>
     <div class="container">
         <!-- Header -->
@@ -53,7 +55,7 @@
                             </button>
                         </div>
                     </form>
-
+    
                     <div class="quick-links">
                         <p>Быстрый анализ популярных сайтов:</p>
                         <div class="quick-buttons">
@@ -72,7 +74,7 @@
                     </div>
                 </div>
             </section>
-
+    
             <!-- Results Section -->
             <section id="resultsSection" class="results-section" style="display: none;">
                 <div class="card">
@@ -83,7 +85,7 @@
                             <span id="analysisTime" class="time-display"></span>
                         </div>
                     </div>
-
+    
                     <!-- Loading State -->
                     <div id="loadingState" class="loading-state">
                         <div class="spinner"></div>
@@ -101,7 +103,7 @@
                             </div>
                         </div>
                     </div>
-
+    
                     <!-- Results Content -->
                     <div id="resultsContent" class="results-content" style="display: none;">
                         <!-- Color Palette -->
@@ -114,7 +116,7 @@
                                 <span id="colorStats"></span>
                             </div>
                         </div>
-
+    
                         <!-- Typography -->
                         <div class="result-section">
                             <h3><span class="section-icon material-symbols-outlined">format_size</span>Типографика</h3>
@@ -122,7 +124,7 @@
                                 <!-- Typography will be injected here -->
                             </div>
                         </div>
-
+    
                         <!-- Композиция -->
                         <div class="result-section">
                             <h3><span class="section-icon material-symbols-outlined">dashboard</span>Композиция</h3>
@@ -137,7 +139,7 @@
                                 <!-- Patterns will be injected here -->
                             </div>
                         </div>
-
+    
                         <!-- Design Tokens -->
                         <div class="result-section">
                             <h3><span class="section-icon material-symbols-outlined">token</span>Дизайн-токены</h3>
@@ -158,14 +160,14 @@
                                 </div>
                             </div>
                         </div>
-
+    
                         <!-- Actions -->
                         <div class="actions-section">
                             <button class="btn-secondary" id="exportBtn"><span class="material-symbols-outlined">download</span>Экспорт дизайн-системы</button>
                             <button class="btn-secondary" id="analyzeAnotherBtn"><span class="material-symbols-outlined">refresh</span>Анализировать другой сайт</button>
                         </div>
                     </div>
-
+    
                     <!-- Error State -->
                     <div id="errorState" class="error-state" style="display: none;">
                         <div class="error-icon material-symbols-outlined">error</div>
@@ -175,7 +177,7 @@
                     </div>
                 </div>
             </section>
-
+    
             <!-- Synthesis Section -->
             <section id="synthesisSection" class="synthesis-section" style="display: none;">
                 <div class="card">
@@ -227,7 +229,7 @@
                     </div>
                 </div>
             </section>
-
+    
             <!-- Для отображения истории -->
             <section class="history-section">
                 <div class="card">
@@ -250,15 +252,16 @@
                     </div>
                 </div>
             </section>
-
+    
         </main>
-
+    
         <!-- Footer -->
         <footer class="footer">
             <p>Auto UI Design System Analyzer | Дипломная работа</p>
         </footer>
     </div>
-
+    
     <script src="js/app.js"></script>
+
 </body>
 </html>
